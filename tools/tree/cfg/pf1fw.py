@@ -2,7 +2,7 @@ REPO='/home/claude/puma-f1-27fw-order'; KEY='pf1-27fw'
 TITLE='PUMA F1 27FW 系列樹狀圖'; WM='PUMA F1'; H1='27FW 分站特別版 系列樹狀圖'
 LINK='https://marcwang13.github.io/puma-f1-27fw-order/'; PDF='PUMA_F1_27FW_系列樹狀圖.pdf'
 ROOT='PUMA F1 27FW'; ROOTSUB='2027 下半季分站特別版'; COLS=2
-FOOT='資料來源：PUMA F1 27FW 訂貨系統（原廠 Special Edition H2 商品資料），2026/12 版。建議售價＝台灣建議售價（NTD）。角色標籤為艾盟仕內部整理，供選貨參考。'
+FOOT='資料來源：PUMA F1 27FW 訂貨系統（品牌 Special Edition H2 商品資料），2026/12 版。建議售價＝台灣建議售價（NTD）。角色標籤為艾盟仕內部整理，供選貨參考。'
 T={'Scuderia Ferrari':'法拉利','McLaren':'麥拉倫'}
 def series(x): return T[x['sheet']]+' '+x['series'].split('・')[-1]
 def intro(name,v): return ''
